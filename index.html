@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vijayam Illam · House Warming Invitation</title>
+<meta name="description" content="With the blessings of the Almighty, we warmly invite you to the House Warming of Vijayam Illam — Wednesday, 20 January 2027, 5:00–7:00 AM, Jafferkhanpet, Chennai.">
+<meta name="theme-color" content="#161D2C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vijayam Illam · House Warming">
+<meta property="og:description" content="You are warmly invited — Wednesday, 20 January 2027 · Muhurtham 5:00–7:00 AM · No. 12, Sivaguru Street, Jafferkhanpet, Saidapet, Chennai.">
+<meta property="og:image" content="assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Noto+Serif+Tamil:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261209">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='76' font-size='78'%3E%F0%9F%AA%94%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<main class="stage" id="stage">
+
+  <!-- Full-screen Architectural Twilight World (9:16 mobile, 16:9 desktop) -->
+  <div class="world" id="world">
+    <picture class="world-picture">
+      <source id="world-src-mobile" media="(max-width: 899px)" srcset="assets/house-illam-mobile.jpg">
+      <img
+        class="world-photo"
+        id="world-img"
+        src="assets/house-illam-desktop.jpg"
+        alt="Vijayam Illam glowing warmly at twilight"
+        decoding="async"
+        fetchpriority="high"
+      >
+    </picture>
+    <canvas class="world-fx" id="world-fx" aria-hidden="true"></canvas>
+    <div class="world-scrim" aria-hidden="true"></div>
+  </div>
+
+  <!-- Cinematic depth-of-field backdrop when scroll opens over the building -->
+  <div class="veil" aria-hidden="true"></div>
+
+  <!-- Full-stage Articulated Walking & Character Canvas for Child Murugar -->
+  <div class="murugar-stage" id="murugar-stage">
+    <canvas
+      class="murugar-canvas"
+      id="murugar-canvas"
+      role="button"
+      tabindex="0"
+      aria-label="Animated child form of Lord Murugan walking in to open the invitation scroll. Tap for blessings."
+      title="Tap for blessings"
+    ></canvas>
+    <img id="murugar-src" src="assets/murugar-hero.png" alt="" hidden decoding="async" fetchpriority="high">
+  </div>
+
+  <!-- Ornate Silk & Gold Invitation Scroll (opens smoothly in front of building) -->
+  <div class="scroll" id="scroll" role="dialog" aria-label="House warming invitation">
+    <div class="rod rod-top" aria-hidden="true"></div>
+    <div class="scroll-clip">
+      <div class="paper">
+        <div class="corner tl" aria-hidden="true"></div>
+        <div class="corner tr" aria-hidden="true"></div>
+        <div class="corner bl" aria-hidden="true"></div>
+        <div class="corner br" aria-hidden="true"></div>
+        <div class="scroll-sheen" aria-hidden="true"></div>
+
+        <button class="scroll-close" id="scroll-close" type="button" aria-label="Close invitation scroll" title="Close scroll">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+
+        <div class="paper-inner">
+          <p class="invocation ta rv" style="--d:.05s">ஸ்ரீ விநாயகர் துணை</p>
+          <p class="kicker ta rv" style="--d:.12s">எங்கள் புதுமனை புகுவிழா</p>
+
+          <h1 class="title">
+            <span class="title-a">Welcome to our</span>
+            <span class="title-b">House Warming</span>
+          </h1>
+          <p class="sub ta rv" style="--d:.38s">அன்புடன் அழைக்கிறோம்</p>
+
+          <div class="rule rv" style="--d:.46s"><i></i><b>✦</b><i></i></div>
+
+          <p class="home-name rv" style="--d:.52s">VIJAYAM ILLAM<span class="ta">விஜயம் இல்லம்</span></p>
+
+          <div class="details rv" style="--d:.58s">
+            <div class="cell">
+              <span class="lbl">Date</span>
+              <span class="val">Wed, 20 Jan 2027</span>
+              <span class="ta small">புதன், ஜனவரி 20</span>
+            </div>
+            <div class="cell">
+              <span class="lbl">Muhurtham</span>
+              <span class="val">5:00 – 7:00 AM</span>
+              <span class="ta small">முகூர்த்த நேரம்</span>
+            </div>
+          </div>
+
+          <p class="addr rv" style="--d:.66s">
+            No. 12, Sivaguru Street, Jafferkhanpet,<br>
+            Saidapet, Chennai – 600 083
+          </p>
+
+          <div class="count rv" id="count" style="--d:.74s">
+            <div class="cd"><b id="cd-d">—</b><span>days</span></div>
+            <div class="cd"><b id="cd-h">—</b><span>hrs</span></div>
+            <div class="cd"><b id="cd-m">—</b><span>min</span></div>
+            <span class="count-label ta">முகூர்த்தத்திற்கு</span>
+          </div>
+
+          <div class="actions rv" style="--d:.84s">
+            <a class="btn primary" id="maps" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z" fill="currentColor"/></svg>
+              Open in Maps
+            </a>
+            <button class="btn" id="ics" type="button">
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M7 2v3M17 2v3M4 8h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              Add to Calendar
+            </button>
+            <a class="btn" id="rsvp" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.6 9.2c.3-.7.7-.7 1-.7h.6c.2 0 .5 0 .7.6l.6 1.4c.1.2 0 .4-.1.6l-.5.6c-.2.2-.1.4 0 .6.3.6 1.2 1.6 2.1 2 .2.1.4.1.6-.1l.6-.6c.2-.2.4-.2.6-.1l1.4.7c.3.2.3.5.3.7 0 .5-.2 1.3-.9 1.7-.6.4-1.5.5-2.5.1-1-.4-2.4-1.4-3.4-2.5-1-1.1-1.9-2.6-2-3.8-.1-.8.1-1.2.4-1.6z" fill="currentColor"/></svg>
+              RSVP
+            </a>
+            <button class="btn ghost" id="share" type="button" aria-label="Share this invitation" title="Share">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12M12 3 8 7M12 3l4 4M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+
+          <p class="bless ta rv" style="--d:.94s">உங்கள் வருகைக்காக காத்திருக்கிறோம்</p>
+        </div>
+      </div>
+    </div>
+    <div class="rod rod-bottom" aria-hidden="true"></div>
+  </div>
+
+</main>
+
+<!-- Floating jasmine petals -->
+<div class="petals" aria-hidden="true">
+  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+</div>
+
+<!-- Chrome Controls -->
+<button class="skip" id="skip" type="button">Skip reveal <span>▸</span></button>
+
+<button class="peek" id="peek" type="button" aria-pressed="false" title="Close or open invitation scroll">
+  <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+  <span class="peek-lbl">View Home</span>
+</button>
+
+<button class="sound" id="sound" type="button" aria-pressed="false" title="Toggle ambience">
+  <svg class="ico-off" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M17 9l4 6M21 9l-4 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+  <svg class="ico-on" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+</button>
+
+<button class="replay" id="replay" type="button" title="Replay the reveal" aria-label="Replay the reveal">
+  <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="main.js?v=20261209"></script>
+</body>
+</html>
